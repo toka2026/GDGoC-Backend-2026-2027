@@ -1,0 +1,83 @@
+ <!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Selectors & Combinators</title>
+    <link rel="stylesheet" href="style4.css">
+</head>
+<body>
+
+    <h1>CSS Selectors & Combinators</h1>
+
+    <h2>1. Basic Selectors</h2>
+
+    <p>Element Selector - This is a paragraph.</p>
+
+    <p class="myClass">Class Selector - This is a paragraph with a class.</p>
+
+    <p id="myId">ID Selector - This is a paragraph with an ID.</p>
+
+    <div>Universal Selector - This is a div.</div>
+
+    <h3>Grouping Selector</h3>
+    <p>This is a grouping example.</p>
+
+
+    <h2>2. Child Combinator ( > )</h2>
+
+    <div class="parent">
+        <p>Direct child paragraph 1</p>
+        <p>Direct child paragraph 2</p>
+
+        <div>Direct child div</div>
+
+        <div>
+            <p>Nested paragraph</p>
+        </div>
+
+        <span>Direct child span</span>
+    </div>
+
+
+    <h2>3. Adjacent Sibling Combinator ( + )</h2>
+
+    <div class="adjacent">
+        <h2>Heading</h2>
+        <p>First paragraph after h2</p>
+        <p>Second paragraph after h2</p>
+
+        <div>First div</div>
+        <div>Div immediately after another div</div>
+    </div>
+
+
+    <h2>4. General Sibling Combinator ( ~ )</h2>
+
+    <div class="general">
+
+        <h2>Heading</h2>
+        <p>First paragraph after h2</p>
+        <p>Second paragraph after h2</p>
+
+        <div class="special">Specific div</div>
+        <div>First div after specific div</div>
+        <div>Second div after specific div</div>
+
+        <h3>Heading 3</h3>
+        <span>First span after h3</span>
+        <span>Second span after h3</span>
+
+    </div>
+
+
+    <h2>5. Child Pseudo-Classes</h2>
+
+    <div class="children">
+        <div>Child 1</div>
+        <div>Child 2</div>
+        <div>Child 3</div>
+        <div>Child 4</div>
+        <div>Child 5</div>
+    </div>
+
+</body>
+</html>
